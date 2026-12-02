@@ -1,0 +1,14 @@
+div{
+    /* border-color: #009688; */
+    border: 4px solid #FF5722 ;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+}
+div p{
+    background-color:#DDDDDD ;
+    padding: inherit;
+    font-size: 30px;
+    border: inherit;
+  
+}

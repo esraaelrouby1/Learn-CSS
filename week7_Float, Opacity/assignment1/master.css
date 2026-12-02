@@ -1,0 +1,30 @@
+.parent{
+    width: 800px;
+    background-color: #EEEEEE;
+    text-align: center;
+    padding: 0px;
+}
+
+.full-width,.one-third,.half,.quarter{
+    background-color: #DDDDDD;
+    padding: 10px 0px;
+    margin:15px 0px 15px 15px;
+    float:left;
+}
+.full-width{
+    width: calc((100% - (15px * 2) ) / 1);
+    
+}
+.one-third{
+    width: calc((100% - (15px * 4)) / 3);
+}
+.half{
+    width: calc((100% - (15px * 3)) / 2);
+}
+.quarter{
+     width: calc((100% - (15px * 5)) / 4);
+}
+.clear{
+    display: block;
+    clear: both;
+}

@@ -1,0 +1,14 @@
+div{
+    background-color: #A52A2A;
+    color: white;
+    box-sizing: border-box;
+    padding: 10px;
+    margin: 10px;
+    width: 400px;
+   
+    
+}
+.title-4{
+    overflow: hidden;
+     height: 40px;
+}

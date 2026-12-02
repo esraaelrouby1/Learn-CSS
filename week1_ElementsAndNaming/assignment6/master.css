@@ -1,0 +1,21 @@
+/* في أسماء ال Identifiers التالية حدد ما الذي يتبع ال Best Practice عن طريق كتابة Good أو Bad في التعليق قبل الإسم */
+
+/* Bad */
+.USERNAME {
+}
+
+/* Good */
+.UserName {
+}
+
+/* Good */
+.user-name {
+}
+
+/* Good */
+.userName {
+}
+
+/* Good */
+.usernameprofile {
+}

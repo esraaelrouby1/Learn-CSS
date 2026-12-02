@@ -1,0 +1,39 @@
+/* في أسماء ال Identifiers التالية حدد ما هو صالح وما هو غير صالح عن طريق كتابة Valid أو Not Valid في التعليق قبل الإسم */
+
+/* Valid */
+._user-name {
+}
+
+/* Valid */
+.-user-name {
+}
+
+/* Not Valid */
+/* 
+
+.1user-name {
+} 
+
+*/
+
+/* Not Valid */
+/* 
+
+.@user-name {
+} 
+
+*/
+
+/* Not Valid */
+/* 
+.user@name {
+} 
+*/
+
+/* Valid */
+._user10name {
+}
+
+/* Valid */
+.u {
+}

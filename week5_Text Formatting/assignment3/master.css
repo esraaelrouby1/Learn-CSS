@@ -1,0 +1,18 @@
+div{
+    width: 400px;
+    background-color: #EEEEEE;
+    padding: 20px;
+    margin: 20px auto;
+}
+
+.two{
+    overflow: hidden;
+    white-space: nowrap;
+    width:300px;
+    border-right: 100px solid #EEEEEE;
+}
+.three{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

@@ -1,0 +1,19 @@
+div{
+    width: 400px;
+    background-color: #EEEEEE;
+    margin-top: 30px;
+    
+    padding: 20px;
+    outline:10px solid #EEEEEE;
+    font-size: 24px;
+}
+.element-element-1{
+  border-left: 5px solid #E91E63;
+}
+.element-element-2{
+  border-left: 5px solid #f3ef30;
+  visibility: hidden;
+}
+.element-element-3{
+  border-left: 5px solid #009688;
+}
