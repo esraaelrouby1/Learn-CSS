@@ -1,0 +1,28 @@
+.parent{
+    width: 400px;
+    padding: 10px;
+    margin: 10px auto;
+    
+}
+.lang{
+    background-color: #eee;
+    list-style:none ;
+    margin: 20px;
+    padding: 20px;
+}
+li .decimal{
+    list-style-type: decimal;
+}
+.roman{
+    list-style-type: upper-roman;
+}
+.circle{
+    list-style-type: circle;
+    list-style-position: inside;
+}
+ul li ol li,
+ul li ul li{
+    background-color: white;
+    margin: 5px;
+    padding: 5px 10px;
+}

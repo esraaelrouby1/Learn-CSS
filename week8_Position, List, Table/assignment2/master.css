@@ -1,0 +1,38 @@
+div{
+    width: 400px;
+    background-color: #eee;
+    justify-content: center;
+    margin: 20px auto;
+    padding: 25px;
+    border-top: 2px solid #F44336;
+    border-bottom: 2px solid #F44336;
+    border-left: 2px solid #2196F3;
+    border-right: 2px solid #2196F3;
+    position: relative;
+}
+span{
+    color: white;
+    background-color: #2196F3;
+    padding: 5px 15px;
+    position: absolute;
+}
+.top-left{
+    top: -13%;
+    left: -5%;
+    border-right: 2px solid #F44336;
+}
+.bottom-left{
+    left: -5%;
+    bottom: -13%;
+    border-right: 2px solid #F44336;
+}
+.top-right{
+    top: -13%;
+    right: -5%;
+    border-left: 2px solid #F44336;
+}
+.bottom-right{
+    bottom: -13%;
+    right: -5%;
+    border-left: 2px solid #F44336;
+}
